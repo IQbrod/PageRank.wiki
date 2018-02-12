@@ -1,12 +1,12 @@
-# Implementation of PageRank Calculus in Python
-This repository is resulting of an exercise
+## Implementation of PageRank Calculus in Python  
+This repository is resulting of an exercise  
 **ATD TP1, Master 1 Informatique, Université Grenoble Alpes**
-
-# How to use code
-`python pagerank.py file`
-Returns the pagerank for file graph with hardcoded precision.
-You can edit python variables to modify precision and teleportation probability
-
-`python generator.py N fileName`
-Generates a graph named files/fileName.txt of N pages
-Next page has log(N)/N probability to be referenced by a given page (Unconsidering self referencing)
+  
+## How to use code  
+`python pagerank.py file`  
+Returns the pagerank for file graph with hardcoded precision.  
+You can edit python variables to modify precision and teleportation probability  
+  
+`python generator.py N fileName`  
+Generates a graph named files/fileName.txt of N pages  
+Next page has log(N)/N probability to be referenced by a given page (Unconsidering self referencing)  
